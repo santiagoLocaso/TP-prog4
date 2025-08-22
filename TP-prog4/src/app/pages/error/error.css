@@ -1,0 +1,27 @@
+.error {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #fab1a0;
+  color: #2d3436;
+}
+
+.error h1 {
+  font-size: 6rem;
+  margin: 0;
+}
+
+.error a {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background: #d63031;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.error a:hover {
+  background: #ff7675;
+}

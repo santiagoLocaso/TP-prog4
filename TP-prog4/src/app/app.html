@@ -1,0 +1,16 @@
+<!-- Navegación principal -->
+<nav class="navbar">
+  <h1 class="logo" routerLink="bienvenida">TP prog4</h1>
+  <ul>
+    <li><a routerLink="auth">login/registro</a></li>
+
+    <li><a routerLink="bienvenida">Bienvenida</a></li>
+    <li><a routerLink="sobre-mi">Sobre mí</a></li>
+    <li><a routerLink="error">Error</a></li>
+  </ul>
+</nav>
+
+<!-- Aquí se cargan los componentes según la ruta -->
+<main class="contenido">
+  <router-outlet></router-outlet>
+</main>
